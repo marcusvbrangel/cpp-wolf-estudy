@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/estudo_c__.dir/link.d CMakeFiles/estudo_c__.dir/src/main.cpp.o CMakeFiles/estudo_c__.dir/src/wolf/models/Category.cpp.o CMakeFiles/estudo_c__.dir/src/wolf/models/Product.cpp.o -o estudo_c__
